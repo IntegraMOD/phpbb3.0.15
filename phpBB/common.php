@@ -4,6 +4,7 @@
 * @package phpBB3
 * @version $Id$
 * @copyright (c) 2005 phpBB Group
+* @copyright (c) 2026 IntegraTeam
 * @license http://opensource.org/licenses/gpl-license.php GNU Public License
 *
 * Minimum Requirement: PHP 7.4

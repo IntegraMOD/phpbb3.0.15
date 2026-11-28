@@ -203,8 +203,17 @@ $lang = array_merge($lang, array(
 	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS'	=> 'View global moderation permissions',
 	'ACP_VIEW_USER_PERMISSIONS'			=> 'View user-based permissions',
 
-	'ACP_WORDS'					=> 'Word censoring',
+	'ACP_WORDS'				=> 'Word censoring',
 
+	'ACP_DOCS'				=> 'Docs',
+	'ACP_FIXED_SIDEBAR'		=> 'Fixed sidebar',
+	'ACP_FIXED_TOP'			=> 'Fixed top bar',
+	'ACP_LAYOUT_OPTIONS'	=> 'Layout options',
+	'ACP_NONE'				=> 'None',
+	'ACP_NOTIFICATIONS'		=> 'Notifications',
+	'ACP_THEME_TOGGLE'		=> 'Light or dark',
+	'ACP_VIEW_ALL'			=> 'View all',
+	
 	'ACTION'				=> 'Action',
 	'ACTIONS'				=> 'Actions',
 	'ACTIVATE'				=> 'Activate',

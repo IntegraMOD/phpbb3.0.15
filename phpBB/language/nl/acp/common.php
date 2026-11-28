@@ -202,8 +202,17 @@ $lang = array_merge($lang, array(
 	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS'	=> 'Toon globale moderator permissies',
 	'ACP_VIEW_USER_PERMISSIONS'			=> 'Toon gebruikergebaseerde permissies',
 
-	'ACP_WORDS'					=> 'Censuur',
+	'ACP_WORDS'				=> 'Censuur',
 
+	'ACP_DOCS'				=> 'Documentatie',
+	'ACP_FIXED_SIDEBAR'		=> 'Vaste zijbalk',
+	'ACP_FIXED_TOP'			=> 'Vaste bovenbalk',
+	'ACP_LAYOUT_OPTIONS'	=> 'Lay-outopties',
+	'ACP_NONE'				=> 'Geen',
+	'ACP_NOTIFICATIONS'		=> 'Meldingen',
+	'ACP_THEME_TOGGLE'		=> 'Licht of donker',
+	'ACP_VIEW_ALL'			=> 'Alles weergeven',
+	
 	'ACTION'				=> 'Actie',
 	'ACTIONS'				=> 'Acties',
 	'ACTIVATE'				=> 'Activeren',

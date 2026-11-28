@@ -25,7 +25,7 @@ function getValidThemeColor(requestedColor) {
   }
 
   // Fallback for pages without theme buttons
-  var validColors = ['blue', 'orange', 'green', 'sky', 'purple', 'cyan'];
+  var validColors = ['blue', 'orange', 'green', 'sky', 'purple', 'cyan', 'gray'];
   return validColors.indexOf(requestedColor) !== -1 ? requestedColor : 'blue';
 }
 

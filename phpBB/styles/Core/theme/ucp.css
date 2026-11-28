@@ -195,6 +195,37 @@
     gap: 10px;
 }
 
+@media (min-width: 40.01rem) {
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) {
+        grid-template-columns: minmax(10rem, 35%) minmax(0, 1fr);
+        column-gap: 16px;
+        align-items: start;
+    }
+
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) > :is(.ucp-form-label, .ucp-form-help) {
+        grid-column: 1;
+        margin: 0;
+    }
+
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) > .ucp-form-label {
+        grid-row: 1;
+    }
+
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) > .ucp-form-help {
+        grid-row: 2;
+    }
+
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) > :not(.ucp-form-label):not(.ucp-form-help) {
+        grid-column: 2;
+        margin: 0;
+    }
+
+    .ucp-form-row:not(.login-form-grid .ucp-form-row) > :is(.ucp-form-input, .ucp-form-select) {
+        width: auto;
+        max-width: 100%;
+    }
+}
+
 .ucp-actions {
     display: flex;
     flex-wrap: wrap;

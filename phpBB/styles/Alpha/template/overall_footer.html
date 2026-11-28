@@ -1,0 +1,74 @@
+
+<div id="p_footer"><!-- PUT FOOTER BLOCKS HERE --></div>
+	</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="{U_INDEX}" title="{L_INDEX}">{SITE_LOGO_IMG}</a>
+                <h2>{SITENAME}</h2>
+            </div>
+            <div class="footer-col">
+                <h3>{FORUM_LABEL}</h3>
+                <a href="{U_INDEX}">{FORUM_LABEL}</a>
+                <!-- IF S_DISPLAY_MEMBERLIST --><a href="{U_MEMBERLIST}">{L_MEMBERLIST}</a><!-- ENDIF -->
+                <!-- IF U_VIEWONLINE --><a href="{U_VIEWONLINE}">{L_WHO_IS_ONLINE}</a><!-- ENDIF -->
+                <!-- IF U_TEAM --><a href="{U_TEAM}">{L_THE_TEAM}</a><!-- ENDIF -->
+            </div>
+            <div class="footer-col">
+                <h3>{L_SEARCH}</h3>
+                <!-- IF S_DISPLAY_SEARCH -->
+                <a href="{U_SEARCH}">{L_SEARCH_ADV}</a>
+                <a href="{U_SEARCH_NEW}">{L_SEARCH_NEW}</a>
+                <a href="{U_SEARCH_UNANSWERED}">{L_SEARCH_UNANSWERED}</a>
+                <!-- ENDIF -->
+                <a href="{U_FAQ}">{L_FAQ}</a>
+            </div>
+            <div class="footer-col">
+                <h3>{L_INFORMATION}</h3>
+                <!-- IF not S_IS_BOT --><a href="{U_DELETE_COOKIES}">{L_DELETE_COOKIES}</a><!-- ENDIF -->
+            </div>
+            <div class="footer-col">
+                <!-- IF S_USER_LOGGED_IN -->
+                <h3>{S_USERNAME}</h3>
+                <!-- IF not S_IS_BOT -->
+                <a href="{U_LOGIN_LOGOUT}">{L_LOGOUT}</a>
+                <!-- ENDIF -->
+                <!-- ELSE -->
+                <h3>{L_LOGIN}</h3>
+                <!-- IF not S_IS_BOT -->
+                <a href="{U_LOGIN_LOGOUT}">{L_LOGIN}</a>
+                <!-- IF S_REGISTER_ENABLED and not (S_SHOW_COPPA or S_REGISTRATION) -->
+                <a href="{U_REGISTER}">{L_REGISTER}</a>
+                <!-- ENDIF -->
+                <!-- ENDIF -->
+                <!-- ENDIF -->
+                <!-- IF U_ACP --><a href="{U_ACP}">{L_ACP}</a><!-- ENDIF -->
+                <a href="#top" title="{L_BACK_TO_TOP}">{L_BACK_TO_TOP}</a>
+            </div>
+        </div>
+
+        <div class="footer-meta">
+            <span>{S_TIMEZONE}</span>
+        </div>
+
+	<div class="copyright">{CREDIT_LINE}
+		<!-- IF SITE_COPYRIGHT --><br />{COPYRIGHT}<!-- ENDIF -->
+		<!-- IF TRANSLATION_INFO --><br />{TRANSLATION_INFO}<!-- ENDIF -->
+		<!-- IF DEBUG_OUTPUT --><br />{DEBUG_OUTPUT}<!-- ENDIF -->
+		<!-- IF U_ACP --><br /><strong><a href="{U_ACP}">{L_ACP}</a></strong><!-- ENDIF -->
+	</div>
+	{ADS_8}
+    </div>
+</footer>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	<!-- IF not S_IS_BOT -->{RUN_CRON_TASK}<!-- ENDIF -->
+</div>
+
+</body>
+</html>

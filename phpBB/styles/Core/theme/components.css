@@ -402,6 +402,26 @@ ul.linklist { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap:
 .theme-swatch-orange-light .theme-swatch-center { background: #FFFFFF; color: #E96308; }
 .theme-swatch-orange-dark { border-color: #E96308; }
 .theme-swatch-orange-dark .theme-swatch-center { background: #3d3d3d; color: #E96308; }
+.theme-swatch-green-light { border-color: #1C7D44; }
+.theme-swatch-green-light .theme-swatch-center { background: #FFFFFF; color: #1C7D44; }
+.theme-swatch-green-dark { border-color: #1C7D44; }
+.theme-swatch-green-dark .theme-swatch-center { background: #3d3d3d; color: #1C7D44; }
+.theme-swatch-sky-light { border-color: #0ea5e9; }
+.theme-swatch-sky-light .theme-swatch-center { background: #FFFFFF; color: #0ea5e9; }
+.theme-swatch-sky-dark { border-color: #0ea5e9; }
+.theme-swatch-sky-dark .theme-swatch-center { background: #3d3d3d; color: #0ea5e9; }
+.theme-swatch-purple-light { border-color: #8b5cf6; }
+.theme-swatch-purple-light .theme-swatch-center { background: #FFFFFF; color: #8b5cf6; }
+.theme-swatch-purple-dark { border-color: #8b5cf6; }
+.theme-swatch-purple-dark .theme-swatch-center { background: #3d3d3d; color: #8b5cf6; }
+.theme-swatch-cyan-light { border-color: #06b6d4; }
+.theme-swatch-cyan-light .theme-swatch-center { background: #FFFFFF; color: #06b6d4; }
+.theme-swatch-cyan-dark { border-color: #06b6d4; }
+.theme-swatch-cyan-dark .theme-swatch-center { background: #3d3d3d; color: #06b6d4; }
+.theme-swatch-gray-light { border-color: #2c3e50; }
+.theme-swatch-gray-light .theme-swatch-center { background: #ecf0f1; color: #2c3e50; }
+.theme-swatch-gray-dark { border-color: #95a5a6; }
+.theme-swatch-gray-dark .theme-swatch-center { background: #1b242a; color: #2c3e50; }
 div.buttons div.post-icon,
 div.buttons div.reply-icon,
 div.buttons div.qreply-icon,

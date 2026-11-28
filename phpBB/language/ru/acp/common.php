@@ -205,6 +205,15 @@ $lang = array_merge($lang, array(
 
 	'ACP_WORDS'				=> 'Автоцензор',
 
+	'ACP_DOCS'				=> 'Документация',
+	'ACP_FIXED_SIDEBAR'		=> 'Фиксированная боковая панель',
+	'ACP_FIXED_TOP'			=> 'Фиксированная верхняя панель',
+	'ACP_LAYOUT_OPTIONS'	=> 'Параметры макета',
+	'ACP_NONE'				=> 'Нет',
+	'ACP_NOTIFICATIONS'		=> 'Уведомления',
+	'ACP_THEME_TOGGLE'		=> 'Светлая или тёмная',
+	'ACP_VIEW_ALL'			=> 'Показать все',
+	
 	'ACTION'				=> 'Действие',
 	'ACTIONS'				=> 'Действия',
 	'ACTIVATE'				=> 'Включить',

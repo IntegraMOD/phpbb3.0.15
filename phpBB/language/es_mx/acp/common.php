@@ -205,7 +205,16 @@ $lang = array_merge($lang, array(
 	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS'	=> 'Ver permisos de moderadores globales',
 	'ACP_VIEW_USER_PERMISSIONS'			=> 'Ver permisos de usuarios',
 
-	'ACP_WORDS'		=> 'Palabras censuradas',
+	'ACP_WORDS'				=> 'Palabras censuradas',
+
+	'ACP_DOCS'				=> 'Documentación',
+	'ACP_FIXED_SIDEBAR'		=> 'Barra lateral fija',
+	'ACP_FIXED_TOP'			=> 'Barra superior fija',
+	'ACP_LAYOUT_OPTIONS'	=> 'Opciones de diseño',
+	'ACP_NONE'				=> 'Ninguno',
+	'ACP_NOTIFICATIONS'		=> 'Notificaciones',
+	'ACP_THEME_TOGGLE'		=> 'Claro u oscuro',
+	'ACP_VIEW_ALL'			=> 'Ver todo',
 
 	'ACTION'		=> 'Acción',
 	'ACTIONS'		=> 'Acciones',
@@ -255,8 +264,8 @@ $lang = array_merge($lang, array(
 
 	'MANAGE'					=> 'Administrar',
 	'MENU_TOGGLE'				=> 'Ocultar o mostrar el menú lateral',
-	'MORE'					=> 'Más',			// No usado de momento
-	'MORE_INFORMATION'		=> 'Más información »',
+	'MORE'						=> 'Más',			// No usado de momento
+	'MORE_INFORMATION'			=> 'Más información »',
 	'MOVE_DOWN'					=> 'Bajar',
 	'MOVE_UP'					=> 'Subir',
 
