@@ -252,19 +252,17 @@ window.addEventListener('unload', () => {
 								</a>
 							</li>
 						<!-- ENDIF -->
-
+							<li>
+								<a href="{U_MEMBERLIST}?mode=viewprofile&un={S_USERNAME}" title="{L_READ_PROFILE}" role="menuitem">
+									<i class="fa-solid fa-user"></i><span> {L_READ_PROFILE}</span>
+								</a>
+							</li>
 							<li>
 								<a href="{U_PROFILE}" title="{L_PROFILE}" role="menuitem">
 									<i class="fa-solid fa-sliders"></i><span> {L_PROFILE}</span>
 								</a>
 							</li>
-						<!-- IF U_USER_PROFILE -->
-							<li>
-								<a href="{U_USER_PROFILE}" title="{L_READ_PROFILE}" role="menuitem">
-									<i class="fa-solid fa-user"></i><span> {L_READ_PROFILE}</span>
-								</a>
-							</li>
-						<!-- ENDIF -->
+
 						<!-- IF S_DISPLAY_SEARCH -->
 							<li><a href="{U_SEARCH_SELF}"><i class="fa-regular fa-file fa-lg"></i> {L_SEARCH_SELF}</a></li>
 						<!-- ENDIF -->
