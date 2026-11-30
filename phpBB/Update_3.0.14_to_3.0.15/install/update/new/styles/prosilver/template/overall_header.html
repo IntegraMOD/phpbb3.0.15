@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html dir="{S_CONTENT_DIRECTION}" lang="{S_USER_LANG}">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset={S_CONTENT_ENCODING}" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="{S_USER_LANG}" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+{META}
+<title>{SITENAME} &bull; <!-- IF S_IN_MCP -->{L_MCP} &bull; <!-- ELSEIF S_IN_UCP -->{L_UCP} &bull; <!-- ENDIF -->{PAGE_TITLE}</title>
+<link rel="icon" type="image/x-icon" href="{ROOT_PATH}images/favicon.ico">
+
+<!-- IF S_ENABLE_FEEDS -->
+	<!-- IF S_ENABLE_FEEDS_OVERALL --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {SITENAME}" href="{U_FEED}" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_NEWS --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_FEED_NEWS}" href="{U_FEED}?mode=news" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_FORUMS --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_ALL_FORUMS}" href="{U_FEED}?mode=forums" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_TOPICS --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_FEED_TOPICS_NEW}" href="{U_FEED}?mode=topics" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_TOPICS_ACTIVE --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_FEED_TOPICS_ACTIVE}" href="{U_FEED}?mode=topics_active" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_FORUM and S_FORUM_ID --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_FORUM} - {FORUM_NAME}" href="{U_FEED}?f={S_FORUM_ID}" /><!-- ENDIF -->
+	<!-- IF S_ENABLE_FEEDS_TOPIC and S_TOPIC_ID --><link rel="alternate" type="application/atom+xml" title="{L_FEED} - {L_TOPIC} - {TOPIC_TITLE}" href="{U_FEED}?f={S_FORUM_ID}&amp;t={S_TOPIC_ID}" /><!-- ENDIF -->
+<!-- ENDIF -->
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:      ForumImages      
+-->
+<link href="{T_STYLESHEET_LINK}" rel="stylesheet" type="text/css" media="screen, projection" />
+<link href="{T_THEME_PATH}/dark.css" rel="alternate stylesheet" type="text/css" title="dark" id="dark" data-bs-theme="dark" onload="this.media='all'" />
+
+<script>
+// <![CDATA[
+var jump_page = '{LA_JUMP_PAGE}:';
+var on_page = '{ON_PAGE}';
+var per_page = '{PER_PAGE}';
+var base_url = '{A_BASE_URL}';
+var style_cookie = 'phpBBstyle';
+var style_cookie_settings = '{A_COOKIE_SETTINGS}';
+var onload_functions = [];
+var onunload_functions = [];
+ 
+<!-- IF S_USER_PM_POPUP and S_NEW_PM -->
+    var url = '{UA_POPUP_PM}';
+    window.open(url.replace(/&amp;/g, '&'), '_phpbbprivmsg', 'height=225,resizable=yes,scrollbars=yes, width=400');
+<!-- ENDIF -->
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+/**
+* Updated pentapenguin's function for handling multiple calls to window.onload and window.unload 05/02/2024
+*/
+const initFunctions = {
+    onload: [],
+    onunload: []
+};
+	 
+const executeFunctions = (functions) => {
+    functions.forEach(func => {
+	  eval(func);
+    });
+};
+	 
+window.addEventListener('load', () => {
+    executeFunctions(initFunctions.onload);
+});
+	 
+window.addEventListener('unload', () => {
+    executeFunctions(initFunctions.onunload);
+});
+
+// Cookie Consent Functions
+function setCookie(name, value, days) {
+	var expires = "";
+	if (days) {
+	var date = new Date();
+		date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+	expires = "; expires=" + date.toUTCString();
+	}
+	document.cookie = name + "=" + (value || "") + expires + "; path=/";
+}
+
+function getCookie(name) {
+	var nameEQ = name + "=";
+	var ca = document.cookie.split(';');
+	for (var i = 0; i < ca.length; i++) {
+		var c = ca[i];
+	while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+		if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+	}
+	return null;
+}
+
+function acceptCookies() {
+	setCookie('cookie_consent', 'accepted', 365);
+	document.getElementById('cookie-consent-modal').style.display = 'none';
+}
+
+function checkCookieConsent() {
+	if (!getCookie('cookie_consent')) {
+	document.getElementById('cookie-consent-modal').style.display = 'block';
+	}
+}
+
+onload_functions.push('checkCookieConsent()');
+// ]]>
+</script>
+<script src="{ROOT_PATH}assets/js/jquery/jquery-3.6.0.js"></script>
+<script src="{ROOT_PATH}assets/js/jquery/jquery-migrate-3.5.2.js"></script>
+<script src="{ROOT_PATH}assets/js/jquery/jquery-ui-1.14.1.js"></script>
+<script src="{ROOT_PATH}assets/js/styleswitch.js"></script>
+<script src="{ROOT_PATH}assets/js/forum_fn.js"></script>
+<!-- Font Awesome 6.4.2 -->
+<script defer src="{ROOT_PATH}assets/js/all-custom.js"></script>
+<link href="{T_THEME_PATH}/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+
+<link href="{T_THEME_PATH}/light.css" rel="stylesheet" type="text/css" title="light" id="light" />
+
+<!-- IF S_CONTENT_DIRECTION eq 'rtl' -->
+	<link href="{T_THEME_PATH}/bidi.css" rel="stylesheet" type="text/css" media="screen, projection" />
+<!-- ENDIF -->
+	
+</head>
+
+<body id="phpbb" class="section-{SCRIPT_NAME} {S_CONTENT_DIRECTION}">
+
+<!-- IF S_COOKIE_CONSENT_ENABLE -->
+<!-- INCLUDE cookie_consent.html -->
+<!-- ENDIF -->
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="{U_INDEX}" title="{L_INDEX}" id="phpbb_logo"><span class="font-phpbb_logo"></span></a>
+				<h1>{SITENAME}</h1>
+				<p>{SITE_DESCRIPTION}</p>
+				<p class="skiplink"><a href="#start_here">{L_SKIP}</a></p>
+			</div>
+
+		<!-- IF S_DISPLAY_SEARCH and not S_IN_SEARCH -->
+			<div id="search-box">
+				<form action="{U_SEARCH}" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="{L_SEARCH_KEYWORDS}" class="inputbox search" value="<!-- IF SEARCH_WORDS-->{SEARCH_WORDS}<!-- ELSE -->{L_SEARCH_MINI}<!-- ENDIF -->" onclick="if(this.value=='{LA_SEARCH_MINI}')this.value='';" onblur="if(this.value=='')this.value='{LA_SEARCH_MINI}';" />
+					<input class="button2" value="{L_SEARCH}" type="submit" /><br />
+					<a href="{U_SEARCH}" title="{L_SEARCH_ADV_EXPLAIN}">{L_SEARCH_ADV}</a> {S_SEARCH_HIDDEN_FIELDS}
+				</fieldset>
+				</form>
+			</div>
+		<!-- ENDIF -->
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li><a href="{U_INDEX}" accesskey="h"><i class="fa-solid fa-house fa-lg"></i> {L_INDEX}</a> <!-- BEGIN navlinks --> <strong>&#8249;</strong> <a href="{navlinks.U_VIEW_FORUM}">{navlinks.FORUM_NAME}</a><!-- END navlinks --></li>
+				<li class="lightstyle rightside"><a href="#" onclick="setActiveStyleSheet('light'); return false;" title="{L_STYLE_LIGHT}"><i class="fa-solid fa-lightbulb fa-inverse fa-lg"></i></a></li>
+				<li class="darkstyle rightside"><a href="#" onclick="setActiveStyleSheet('dark'); return false;" title="{L_STYLE_DARK}"><i class="fa-solid fa-lightbulb fa-lg"></i></a></li> 
+				<!-- IF U_EMAIL_TOPIC --><li class="rightside"><a href="{U_EMAIL_TOPIC}" title="{L_EMAIL_TOPIC}" class=""><i class="fa-regular fa-envelope fa-lg"></i></a></li><!-- ENDIF -->
+				<!-- IF U_EMAIL_PM --><li class="rightside"><a href="{U_EMAIL_PM}" title="{L_EMAIL_PM}" class=""><i class="fa-regular fa-envelope fa-lg"></i></a></li><!-- ENDIF -->
+				<!-- IF U_PRINT_TOPIC --><li class="rightside"><a href="{U_PRINT_TOPIC}" title="{L_PRINT_TOPIC}" accesskey="p" class=""><i class="fa-solid fa-print fa-lg"></i></a></li><!-- ENDIF -->
+				<!-- IF U_PRINT_PM --><li class="rightside"><a href="{U_PRINT_PM}" title="{L_PRINT_PM}" accesskey="p" class=""><i class="fa-solid fa-print fa-lg"></i></a></li><!-- ENDIF -->
+			</ul>
+
+			<!-- IF not S_IS_BOT and S_USER_LOGGED_IN and S_DISPLAY_PM -->
+			<ul class="linklist leftside">
+				<li><a href="{U_PRIVATEMSGS}"><i class="fa-regular fa-envelope fa-lg"></i> {PRIVATE_MESSAGE_INFO}</a></li>
+			</ul>
+			<!-- ENDIF -->
+
+			<ul class="linklist rightside">
+				<li><a href="{U_FAQ}" title="{L_FAQ_EXPLAIN}"><i class="fa-solid fa-circle-question fa-lg"></i> {L_FAQ}</a></li>
+				<!-- IF not S_IS_BOT -->
+					<!-- IF S_DISPLAY_MEMBERLIST --><li><a href="{U_MEMBERLIST}" title="{L_MEMBERLIST_EXPLAIN}"><i class="fa-solid fa-user-group fa-lg"></i> {L_MEMBERLIST}</a></li><!-- ENDIF -->
+					<!-- IF not S_USER_LOGGED_IN and S_REGISTER_ENABLED and not (S_SHOW_COPPA or S_REGISTRATION) --><li><a href="{U_REGISTER}"><i class="fa-solid fa-pen-to-square fa-lg"></i> {L_REGISTER}</a></li><!-- ENDIF -->
+					<!-- IF S_USER_LOGGED_IN -->
+					<li class="user-dropdown">
+						<a href="#" class="user-dropdown-trigger" aria-haspopup="true"><i class="fa-solid fa-user fa-lg"></i> <strong>{S_USERNAME}</strong> <i class="fa-solid fa-caret-down"></i></a>
+						<ul class="user-dropdown-menu" role="menu">
+							<!-- IF U_RESTORE_PERMISSIONS --><li><a href="{U_RESTORE_PERMISSIONS}" role="menuitem"><i class="fa-solid fa-rotate"></i> {L_RESTORE_PERMISSIONS}</a></li><!-- ENDIF -->
+							<li><a href="{U_MEMBERLIST}?mode=viewprofile&amp;un={S_USERNAME}" title="{L_READ_PROFILE}" role="menuitem"><i class="fa-solid fa-user"></i> {L_READ_PROFILE}</a></li>
+							<li><a href="{U_PROFILE}" title="{L_PROFILE}" accesskey="e" role="menuitem"><i class="fa-solid fa-sliders"></i> {L_PROFILE}</a></li>
+							<!-- IF S_DISPLAY_PM --><li><a href="{U_PRIVATEMSGS}" role="menuitem"><i class="fa-regular fa-envelope"></i> {PRIVATE_MESSAGE_INFO}</a></li><!-- ENDIF -->
+							<!-- IF S_DISPLAY_SEARCH --><li><a href="{U_SEARCH_SELF}" role="menuitem"><i class="fa-regular fa-file"></i> {L_SEARCH_SELF}</a></li><!-- ENDIF -->
+							<li class="separator"><a href="{U_LOGIN_LOGOUT}" title="{L_LOGIN_LOGOUT}" accesskey="x" role="menuitem"><i class="fa-solid fa-power-off"></i> {L_LOGIN_LOGOUT}</a></li>
+						</ul>
+					</li>
+					<!-- ELSE -->
+					<li><a href="{U_LOGIN_LOGOUT}" title="{L_LOGIN_LOGOUT}" accesskey="x"><i class="fa-solid fa-power-off fa-lg"></i> {L_LOGIN_LOGOUT}</a></li>
+					<!-- ENDIF -->
+				<!-- ENDIF -->
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+	<a name="start_here"></a>
+	<div id="page-body">
+		<!-- IF S_BOARD_DISABLED and S_USER_LOGGED_IN and (U_MCP or U_ACP) -->
+		<div id="information" class="rules">
+			<div class="inner"><span class="corners-top"><span></span></span>
+				<strong>{L_INFORMATION}:</strong> {L_BOARD_DISABLED}
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+		<!-- ENDIF -->
