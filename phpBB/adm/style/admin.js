@@ -288,7 +288,7 @@ function initAcpShell()
 	var prefs = {
 		fixedSidebar: saved.fixedSidebar === '1' ? '1' : '0',
 		fixedTop: saved.fixedTop === '0' ? '0' : '1',
-		theme: saved.theme === 'dark' ? 'dark' : 'light'
+		theme: (shell.getAttribute('data-theme') || saved.theme) === 'dark' ? 'dark' : 'light'
 	};
 
 	function isNarrow()
@@ -308,6 +308,13 @@ function initAcpShell()
 	function persist()
 	{
 		var value = 'sidebar=' + desktopMode + '&fixedSidebar=' + prefs.fixedSidebar + '&fixedTop=' + prefs.fixedTop + '&theme=' + prefs.theme;
+		var path = window.location.pathname.replace(/[^\/]*$/, '');
+		while (path.length > 1)
+		{
+			document.cookie = cookieName + '=; path=' + path + '; max-age=0; samesite=lax';
+			document.cookie = cookieName + '=; path=' + path.replace(/\/$/, '') + '; max-age=0; samesite=lax';
+			path = path.replace(/[^\/]*\/$/, '');
+		}
 		document.cookie = cookieName + '=' + encodeURIComponent(value) + '; path=/; max-age=31536000; samesite=lax';
 	}
 
@@ -318,6 +325,7 @@ function initAcpShell()
 		shell.setAttribute('data-fixed-sidebar', prefs.fixedSidebar);
 		shell.setAttribute('data-fixed-top', prefs.fixedTop);
 		shell.setAttribute('data-theme', prefs.theme);
+		document.documentElement.setAttribute('data-acp-theme', prefs.theme);
 		var themeToggle = shell.querySelector('[data-acp-theme-toggle]');
 		if (themeToggle)
 		{

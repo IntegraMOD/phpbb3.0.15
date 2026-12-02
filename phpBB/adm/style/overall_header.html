@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html dir="{S_CONTENT_DIRECTION}" lang="{S_USER_LANG}">
+<html dir="{S_CONTENT_DIRECTION}" lang="{S_USER_LANG}" data-acp-theme="{S_ACP_THEME}">
 <head>
 
 <meta http-equiv="Content-Type" content="text/html; charset={S_CONTENT_ENCODING}" />
@@ -10,6 +10,10 @@
 <meta http-equiv="imagetoolbar" content="no" />
 <!-- IF META -->{META}<!-- ENDIF -->
 <title>{PAGE_TITLE}</title>
+<!-- IF S_ACP_THEME == 'dark' -->
+<meta name="color-scheme" content="dark" />
+<style>html,body{background-color:#0f1623;}</style>
+<!-- ENDIF -->
 
 <link href="style/admin.css" rel="stylesheet" type="text/css" media="screen" />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" type="text/css" media="screen" />
@@ -204,7 +208,7 @@ function switch_menu()
 	<symbol id="acp-cat-MEETING" viewBox="0 0 24 24"><use href="#acp-ic-calendar"/></symbol>
 </svg>
 
-<div id="wrap" class="acp-shell<!-- IF S_USER_NOTICE --> acp-shell-notice<!-- ENDIF -->" data-content-direction="{S_CONTENT_DIRECTION}" data-sidebar-state="expanded" data-fixed-sidebar="0" data-fixed-top="1">
+<div id="wrap" class="acp-shell<!-- IF S_USER_NOTICE --> acp-shell-notice<!-- ENDIF -->" data-content-direction="{S_CONTENT_DIRECTION}" data-sidebar-state="expanded" data-fixed-sidebar="0" data-fixed-top="1" data-theme="{S_ACP_THEME}">
 	<a class="acp-skip" href="#main">{L_SKIP}</a>
 
 	<!-- IF not S_USER_NOTICE -->
